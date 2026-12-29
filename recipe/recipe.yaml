@@ -1,6 +1,6 @@
 context:
   name: pyigras
-  version: "2.0.2"
+  version: "2.3.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 7cdc5966d94aed2542dab355081640351e3ee88e44327d3628b261b28184367e
+  sha256: fd60ae89cd6d1a329d46cd3c37a1dab7c211d8a22d9937175a4efda42990dfe1
 
 build:
   number: 0
